@@ -1,0 +1,6 @@
+# Advent of Code puzzle inputs
+inputs/*
+
+.idea
+*.iml
+out/
